@@ -10,3 +10,39 @@ GRM 모형의 개발 연혁은 다음과 같다.
 * 2017년에는 GRM 모형을 GIS 및 GUI와 분리하여 독립적인 실행파일로 개발하였다. .NET을 이용한 병렬계산 기법과 계산시간 간격(dt)을 변화시킬 수 있는 기법을 개발하였다.
 
 GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있으며, 모형의 안정성 향상, 기능 추가, 모델링 S/W 개발 등이 진행되고 있다.
+
+## GRM GUI
+2017.3. 현재 GRM GUI는 GRM 모형과 통합된 형태로 개발되었으며, MapWindow 4.8.8 plug-in 인 MW-GRM에 포함되어 있다.
+현재 GRM 모형의 QGIS plug-in GUI를 개발 중에 있다.
+
+## Pre and post-processing tools
+GRM 모형은 DEM, 토양도 및 토지피복도를 이용해서 생성된 지형 및 공간자료와 강우 레이어 등과 같은 많은 래스터 자료를 이용한다.
+Pre- and post-processing tools는 GRM의 입력자료 생성과 래스터 파일 처리를 위한 다양한 기능을 제공한다.
+Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
+
+1. GRM Tools
+GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리하기 위한 다양한 도구를 포함하고 있다.
+점 자료를 이용한 래스터 레이어 생성, 래스터 파일의 변환 및 클리핑과 리샘플링, 텍스트 파일 편집, 강우자료의 보정, 래스터 시계열 자료로 부터 다양한 정보 추출 기능, 위성영상을 이용한 강우 자료 생성, 정밀토양도를 이용한 토성 및 토양심 자료 생성 등의 기능을 제공한다.
+MW-GRM의 메뉴로 제공된다.
+
+2. Drainage Tools
+(Drainage Tools는 현재 개발 중이며, 향후 GRM의 QGIS plug-in GUI와 함께 제동될 예정이다.)
+DEM 분석을 통해서 유역, 경사, 흐름방향, 흐름누적수, 하천망 레이어 등과 같이 GRM의 입력 지형자료를 생성할 수 있는 GIS 도구이다.
+
+## Download
+### Latest version
+GRM2017 beta ( uploaded June 20, 2017 )
+GRMv2017 환경설정 및 시작 가이드라인.pdf ( uploaded June 20, 2017 )
+- 콘솔 방식으로 실행되는 GRM 모형(GRM2017 베타 버전)
+- Sample Data와 Document 포함
+
+### MW-GRM
+MWGRM_20170301 ( uploaded June 20, 2017 )
+MWGRM 환경설정 및 시작 가이드라인.pdf ( uploaded June 20, 2017 )
+- GRM2016, GUI, GRM Tools, Sample Data, Document 포함
+- MapWindow 4.8.8 환경에서 실행하기 위한 plug-in
+- 2016년까지 개발된 모형으로 버그 수정 수준에서 유지관리됨
+
+### Pre- and post-processing tools
+- 현재 : GRM Tools가 MW-GRM에 포함되어 있음
+- 향후 : GRM Tools, Drainage Tools가 QGIS plug-in과 함께 제공 예정

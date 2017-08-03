@@ -42,7 +42,7 @@ Pre- and post-processing tools consist of Drainage Tools and GRM Tools.
 ### MW-GRM
 * [MWGRMv2016_20170301](https://github.com/floodmodel/GRM/blob/master/MWGRM_20170301.zip) (uploaded June 20, 2017)    
   MapWindow 4.8.8 plug-in for the GRM2016    
-  Including the GRM2016 model executable file, MapWindow plug-in file, GRM Tools, and Sample data    
+  Including the GRM2016 model executable file, MapWindow plug-in files, GRM Tools, and Sample data    
   This had been developed in 2016. And it is managed about not functional upgrade but fixing minor bug. And technical support is not available.    
 
 * [MWGRMv2016 manual in Korean.pdf](https://github.com/floodmodel/GRM/blob/master/MWGRM_GRMv2016_manual_20170305_Korean.pdf) (uploaded June 20, 2017)

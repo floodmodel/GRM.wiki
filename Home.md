@@ -33,13 +33,13 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
 
 ## Download
 ### Latest version
-* [GRM2017 beta](https://github.com/floodmodel/GRM/blob/master/GRMv2017_20170803.zip)( uploaded Aug. 03, 2017 )    
+* [GRM2017 beta](https://github.com/floodmodel/GRM/blob/master/GRMv2017_20170803.zip) ( uploaded Aug. 03, 2017 )    
  Console 방식으로 실행되는 GRM 모형(GRM2017 베타 버전)    
  GRM2017 모형 실행 파일, Sample data 포함
 
-* [GRMv2017 manual in Korean.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017_manual_20170803_Korean.pdf)( uploaded Aug. 03, 2017 )
-* [GRMv2017 manual in English.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017_manual_20170803_English.pdf)( uploaded Aug. 03, 2017 )
-* [GRMv2017 환경설정 및 시작 가이드라인 20170630.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017_%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95_%EB%B0%8F_%EC%8B%9C%EC%9E%91_%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8_20170630.pdf)( uploaded June 20, 2017 )
+* [GRMv2017 manual in Korean.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017_manual_20170803_Korean.pdf) ( uploaded Aug. 03, 2017 )
+* [GRMv2017 manual in English.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017_manual_20170803_English.pdf) ( uploaded Aug. 03, 2017 )
+* [GRMv2017 환경설정 및 시작 가이드라인 20170630.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017_%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95_%EB%B0%8F_%EC%8B%9C%EC%9E%91_%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8_20170630.pdf) ( uploaded June 20, 2017 )
 ### MW-GRM
 * [MWGRMv2016_20170301](https://github.com/floodmodel/GRM/blob/master/MWGRM_20170301.zip) ( uploaded June 20, 2017 )    
   MapWindow 4.8.8 환경에서 실행하기 위한 plug-in    

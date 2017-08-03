@@ -11,10 +11,11 @@ The Grid-based Rainfall–Runoff Model (GRM) is a physically based distributed r
 The GRM is continuously being developed by Korea Institute of Civil Engineering and Building Technology. A stability improvement of the model, addition of functions, and development of modeling softwares are currently in progress.
 
 ## GRM GUI
-GRM GUI was developed as integrated the GRM v2016 with GUI. 
+GRM GUI was developed as integrated the GRM v2016 with GUI.
 GRM GUI was released as MapWindow 4.8.8 plug-in (MW-GRM).
-MW-GRM is not supported with the GRM v2017. 
+MW-GRM is not supported with the GRM v2017.
 Currently, the GRM GUI for QGIS plug-in for GRM v2017 is in developing.
+
 
 ## Pre and post-processing tools
 GRM 모형은 DEM, 토양도 및 토지피복도를 이용해서 생성된 지형 및 공간자료와 강우 레이어 등과 같은 많은 래스터 자료를 이용한다.

@@ -34,7 +34,7 @@ DEM 분석을 통해서 유역, 경사, 흐름방향, 흐름누적수, 하천망
 GRM2017 beta( uploaded June 20, 2017 )
 GRMv2017 manual.pdf
 GRMv2017 환경설정 및 시작 가이드라인.pdf ( uploaded June 20, 2017 )
-- 콘솔 방식으로 실행되는 GRM 모형(GRM2017 베타 버전)
+- Console 방식으로 실행되는 GRM 모형(GRM2017 베타 버전)
 - GRM2017 모형 실행 파일, Sample data, manual포함
 ### MW-GRM
 MWGRM_20170301 ( uploaded June 20, 2017 )

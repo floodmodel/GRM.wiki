@@ -22,13 +22,13 @@ GRM 모형은 DEM, 토양도 및 토지피복도를 이용해서 생성된 지�
 Pre- and post-processing tools는 GRM의 입력자료 생성과 래스터 파일 처리를 위한 다양한 기능을 제공한다.
 Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 
-1. GRM Tools
-* GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리하기 위한 다양한 도구를 포함하고 있다.
+1. GRM Tools    
+GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리하기 위한 다양한 도구를 포함하고 있다.
 * 점 자료를 이용한 래스터 자료 생성, 래스터 파일의 변환 및 클리핑과 리샘플링, 텍스트 파일 편집, 강우자료의 보정, 래스터 시계열 자료로 부터 다양한 정보 추출 기능, 위성영상을 이용한 강우 자료 생성, 정밀토양도를 이용한 토성 및 토양심 자료 생성 등의 기능을 제공한다.
 * MW-GRM의 메뉴로 제공된다.
 
-2. Drainage Tools
-* (Drainage Tools는 현재 개발 중이며, 향후 GRM의 QGIS plug-in GUI와 함께 제동될 예정이다.)
+2. Drainage Tools    
+(Drainage Tools는 현재 개발 중이며, 향후 GRM의 QGIS plug-in GUI와 함께 제동될 예정이다.)
 * DEM 분석을 통해서 유역, 경사, 흐름방향, 흐름누적수, 하천망 등과 같은 GRM의 입력 지형자료를 생성할 수 있는 GIS 도구이다.
 
 ## Download

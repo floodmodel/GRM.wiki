@@ -11,25 +11,25 @@ The Grid-based Rainfall–Runoff Model (GRM) is a physically based distributed r
 The GRM is continuously being developed by Korea Institute of Civil Engineering and Building Technology. A stability improvement of the model, addition of functions, and development of modeling softwares are currently in progress.
 
 ## GRM GUI
-GRM GUI was developed as integrated the GRM v2016 with GUI.
-GRM GUI was released as MapWindow 4.8.8 plug-in (MW-GRM).
-MW-GRM is not supported with the GRM v2017.
+GRM GUI was developed as integrated the GRM v2016 with GUI.    
+GRM GUI was released as MapWindow 4.8.8 plug-in (MW-GRM).    
+The GRM v2017 is not supported in the MW-GRM.    
 Currently, the GRM GUI for QGIS plug-in for GRM v2017 is in developing.
 
-
 ## Pre and post-processing tools
-GRM 모형은 DEM, 토양도 및 토지피복도를 이용해서 생성된 지형 및 공간자료와 강우 레이어 등과 같은 많은 래스터 자료를 이용한다.
-Pre- and post-processing tools는 GRM의 입력자료 생성과 래스터 파일 처리를 위한 다양한 기능을 제공한다.
-Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
+The GRM uses many topographical and spatial data established based on a DEM, soil and land cover maps,     
+and rainfall raster file as input data.    
+Pre- and post-processing tools provide various functions to make the GRM input files and to process raster files.    
+Pre- and post-processing tools consist of Drainage Tools and GRM Tools.
 
-1. GRM Tools
-GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리하기 위한 다양한 도구를 포함하고 있다.
-점 자료를 이용한 래스터 레이어 생성, 래스터 파일의 변환 및 클리핑과 리샘플링, 텍스트 파일 편집, 강우자료의 보정, 래스터 시계열 자료로 부터 다양한 정보 추출 기능, 위성영상을 이용한 강우 자료 생성, 정밀토양도를 이용한 토성 및 토양심 자료 생성 등의 기능을 제공한다.
-MW-GRM의 메뉴로 제공된다.
+1. GRM Tools    
+    GRM Tools include various functions for pre- and post-processing of many input and output files.
+* Creating raster data using point data, raster file conversion, raster file clipping and resampling, editing text file, and rainfall data calibration
+* Extracting information from raster time series data, making rainfall data using satellite image data, and making soil texture and soil depth data from detailed soil map
 
-2. Drainage Tools
-(Drainage Tools는 현재 개발 중이며, 향후 GRM의 QGIS plug-in GUI와 함께 제동될 예정이다.)
-DEM 분석을 통해서 유역, 경사, 흐름방향, 흐름누적수, 하천망 레이어 등과 같이 GRM의 입력 지형자료를 생성할 수 있는 GIS 도구이다.
+2. Drainage Tools    
+    (Drainage Tools is currently in developing. It will be provied within the GRM QGIS plug-in GUI.)    
+* The watershed, slope, flow direction, flow accumulation, stream network raster files generated in DEM analyses can be created using the Drainge Tools.
 
 ## Download
 ### Latest version

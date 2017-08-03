@@ -38,11 +38,11 @@ DEM 분석을 통해서 유역, 경사, 흐름방향, 흐름누적수, 하천망
 - Console 방식으로 실행되는 GRM 모형(GRM2017 베타 버전)
 - GRM2017 모형 실행 파일, Sample data, manual포함
 ### MW-GRM
-[MWGRM_20170301](https://github.com/floodmodel/GRM/blob/master/MWGRM_20170301.zip) ( uploaded June 20, 2017 )
-[MWGRM 환경설정 및 시작 가이드라인.pdf](https://github.com/floodmodel/GRM/blob/master/MWGRM%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%20%EB%B0%8F%20%EC%8B%9C%EC%9E%91%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8.pdf) ( uploaded June 20, 2017 )
-- MapWindow 4.8.8 환경에서 실행하기 위한 plug-in
-- GRM2016모형 실해파일, MapWindow plug-in GUI, GRM Tools, Sample data, manual 포함
-- 2016년까지 개발된 모형으로 버그 수정 수준에서 유지관리됨
+* [MWGRM_20170301](https://github.com/floodmodel/GRM/blob/master/MWGRM_20170301.zip) ( uploaded June 20, 2017 )
+* [MWGRM 환경설정 및 시작 가이드라인.pdf](https://github.com/floodmodel/GRM/blob/master/MWGRM%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%20%EB%B0%8F%20%EC%8B%9C%EC%9E%91%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8.pdf) ( uploaded June 20, 2017 )
+-  MapWindow 4.8.8 환경에서 실행하기 위한 plug-in
+-  GRM2016모형 실해파일, MapWindow plug-in GUI, GRM Tools, Sample data, manual 포함
+-  2016년까지 개발된 모형으로 버그 수정 수준에서 유지관리됨
 
 ### Pre- and post-processing tools
 - 현재 : GRM Tools가 MW-GRM에 포함되어 있음

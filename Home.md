@@ -12,37 +12,40 @@ GRM 모형의 개발 연혁은 다음과 같다.
 GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있으며, 모형의 안정성 향상, 기능 추가, 모델링 S/W 개발 등이 진행되고 있다.
 
 ## GRM GUI
-2017.3. 현재 GRM GUI는 GRM 모형과 통합된 형태로 개발되었으며, MapWindow 4.8.8 plug-in 인 MW-GRM에 포함되어 있다.
-현재 GRM 모형의 QGIS plug-in GUI를 개발 중에 있다.
+* 2017.3. 현재 GRM GUI는 GRM v2016 모형과 통합된 형태로 개발되었으며,     
+MapWindow 4.8.8 plug-in 인 MW-GRM에 포함되어 있다.    
+* MW-GRM은 GRM v2017은 지원하지 않는다.    
+* 현재 GRM v2017에 대한 QGIS plug-in GUI를 개발 중에 있다.
 
 ## Pre and post-processing tools
-GRM 모형은 DEM, 토양도 및 토지피복도를 이용해서 생성된 지형 및 공간자료와 강우 레이어 등과 같은 많은 래스터 자료를 이용한다.
+GRM 모형은 DEM, 토양도 및 토지피복도를 이용해서 생성된 지형 및 공간자료와 강우 래스터 자료 등과 같은 많은 래스터 자료를 이용한다.
 Pre- and post-processing tools는 GRM의 입력자료 생성과 래스터 파일 처리를 위한 다양한 기능을 제공한다.
 Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 
 1. GRM Tools
-GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리하기 위한 다양한 도구를 포함하고 있다.
-점 자료를 이용한 래스터 레이어 생성, 래스터 파일의 변환 및 클리핑과 리샘플링, 텍스트 파일 편집, 강우자료의 보정, 래스터 시계열 자료로 부터 다양한 정보 추출 기능, 위성영상을 이용한 강우 자료 생성, 정밀토양도를 이용한 토성 및 토양심 자료 생성 등의 기능을 제공한다.
-MW-GRM의 메뉴로 제공된다.
+* GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리하기 위한 다양한 도구를 포함하고 있다.
+* 점 자료를 이용한 래스터 자료 생성, 래스터 파일의 변환 및 클리핑과 리샘플링, 텍스트 파일 편집, 강우자료의 보정, 래스터 시계열 자료로 부터 다양한 정보 추출 기능, 위성영상을 이용한 강우 자료 생성, 정밀토양도를 이용한 토성 및 토양심 자료 생성 등의 기능을 제공한다.
+* MW-GRM의 메뉴로 제공된다.
 
 2. Drainage Tools
-(Drainage Tools는 현재 개발 중이며, 향후 GRM의 QGIS plug-in GUI와 함께 제동될 예정이다.)
-DEM 분석을 통해서 유역, 경사, 흐름방향, 흐름누적수, 하천망 레이어 등과 같이 GRM의 입력 지형자료를 생성할 수 있는 GIS 도구이다.
+* (Drainage Tools는 현재 개발 중이며, 향후 GRM의 QGIS plug-in GUI와 함께 제동될 예정이다.)
+* DEM 분석을 통해서 유역, 경사, 흐름방향, 흐름누적수, 하천망 등과 같은 GRM의 입력 지형자료를 생성할 수 있는 GIS 도구이다.
 
 ## Download
 ### Latest version
-* [GRM2017 beta](https://github.com/floodmodel/GRM/blob/master/GRM2017_20170628.zip)( uploaded June 20, 2017 )
+* [GRM2017 beta](https://github.com/floodmodel/GRM/blob/master/GRM2017_20170628.zip)( uploaded June 20, 2017 )    
+ Console 방식으로 실행되는 GRM 모형(GRM2017 베타 버전)    
+ GRM2017 모형 실행 파일, Sample data 포함
 
 * [GRMv2017 manual.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017%20manual_20170628.pdf)
 * [GRMv2017_환경설정_및_시작_가이드라인_20170630.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017_%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95_%EB%B0%8F_%EC%8B%9C%EC%9E%91_%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8_20170630.pdf)( uploaded June 20, 2017 )
-- Console 방식으로 실행되는 GRM 모형(GRM2017 베타 버전)
-- GRM2017 모형 실행 파일, Sample data, manual포함
 ### MW-GRM
-* [MWGRM_20170301](https://github.com/floodmodel/GRM/blob/master/MWGRM_20170301.zip) ( uploaded June 20, 2017 )
+* [MWGRM_20170301](https://github.com/floodmodel/GRM/blob/master/MWGRM_20170301.zip) ( uploaded June 20, 2017 )    
+  MapWindow 4.8.8 환경에서 실행하기 위한 plug-in    
+  GRM2016모형 실행파일, MapWindow plug-in GUI, GRM Tools, Sample data, manual 포함    
+  2016년까지 개발된 모형으로 버그 수정 수준에서 유지관리됨    
+
 * [MWGRM 환경설정 및 시작 가이드라인.pdf](https://github.com/floodmodel/GRM/blob/master/MWGRM%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%20%EB%B0%8F%20%EC%8B%9C%EC%9E%91%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8.pdf) ( uploaded June 20, 2017 )
--  MapWindow 4.8.8 환경에서 실행하기 위한 plug-in
--  GRM2016모형 실행파일, MapWindow plug-in GUI, GRM Tools, Sample data, manual 포함
--  2016년까지 개발된 모형으로 버그 수정 수준에서 유지관리됨
 
 ### Pre- and post-processing tools
 - 현재 : GRM Tools가 MW-GRM에 포함되어 있음

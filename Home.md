@@ -43,7 +43,7 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
 ### MW-GRM
 * [MWGRMv2016_20170301](https://github.com/floodmodel/GRM/blob/master/MWGRM_20170301.zip) (uploaded June 20, 2017)    
   MapWindow 4.8.8 환경에서 실행하기 위한 plug-in    
-  GRM2016모형 실행파일, MapWindow plug-in GUI, GRM Tools, Sample data, manual 포함    
+  GRM2016모형 실행파일, MapWindow plug-in GUI, GRM Tools, Sample data 포함    
   2016년까지 개발된 모형으로 버그 수정 수준에서 유지관리됨    
 
 * [MWGRMv2016 manual in Korean.pdf](https://github.com/floodmodel/GRM/blob/master/MWGRM_GRMv2016_manual_20170305_Korean.pdf) (uploaded June 20, 2017)

@@ -1,5 +1,5 @@
 ## Introduction to GRM
-The Grid-based Rainfall–Runoff Model (GRM) is a physically based distributed rainfall–runoff model used for simulating rainfall–runoff events. 지표하 유출과 기저 유출을 모의하며, 댐과 저수지와 같은 하천의 유량 조절 시설물에 의한 영향을 모의할 수 있다. The finite volume method is used to discretize governing equations and the Newton–Raphson method is used for nonlinear terms.The development history of the GRM is as follows. 
+The Grid-based Rainfall–Runoff Model (GRM) is a physically based distributed rainfall–runoff model used for simulating rainfall–runoff events. It could simulate overland flow, channel flow, subsurface flow, base flow, and controled flow by stream facilities. The finite volume method is used to discretize governing equations and the Newton–Raphson method is used for nonlinear terms.The development history of the GRM is as follows. 
 
 * The GRM was first developed in 2008. It could simulate overland flow, channel flow, subsurface flow, and controled flow by stream facilities. The model was developed as HyGIS-GRM, an add-on for Hydro Geographic Information System (HyGIS), and was operated as an extension menu under HyGIS.
 * In 2010, the base flow simulation was added. Moreover, a real-time flow analysis module using real-time rainfall data was developed.

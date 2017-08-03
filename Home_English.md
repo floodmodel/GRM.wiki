@@ -16,7 +16,7 @@ The GRM is continuously being developed by Korea Institute of Civil Engineering 
 * Currently, the GRM GUI for QGIS plug-in for GRM v2017 is in developing.
 
 ## Pre and post-processing tools
-The GRM uses many topographical and spatial data established based on a DEM, soil and land cover maps,    
+The GRM uses many topographical and spatial data established based on a DEM, soil and land cover maps,
 and rainfall raster file as input data.    
 Pre- and post-processing tools provide various functions to make the GRM input files and to process raster files.    
 Pre- and post-processing tools consist of Drainage Tools and GRM Tools.

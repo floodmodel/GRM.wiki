@@ -13,7 +13,7 @@ The GRM is continuously being developed by Korea Institute of Civil Engineering 
 ## GRM GUI
 GRM GUI was developed as integrated the GRM v2016 with GUI. 
 GRM GUI was released as MapWindow 4.8.8 plug-in (MW-GRM).
-MW-GRM is not supported with the GRM v2017.
+MW-GRM is not supported with the GRM v2017. 
 Currently, the GRM GUI for QGIS plug-in for GRM v2017 is in developing.
 
 ## Pre and post-processing tools

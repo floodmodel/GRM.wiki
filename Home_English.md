@@ -50,10 +50,10 @@ Pre- and post-processing tools consist of Drainage Tools and GRM Tools.
 * MWGRM manual (in Korean)
 
 ### QGIS-GRM
-- Download at https://github.com/floodmodel/QGIS-GRM
+- Download at https://github.com/floodmodel/GRM-GUI
 - QGIS plugin GUI of GRM model
 
 
 ### Pre- and post-processing tools
-- Download at https://github.com/floodmodel/SpatialTools
+- Download at https://github.com/floodmodel/Spatial-Tools
 - QGIS plug-ins of GRM Tools and Drainage Tools

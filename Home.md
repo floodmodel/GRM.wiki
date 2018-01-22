@@ -59,4 +59,4 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
 
 ### Pre- and post-processing tools
 - GRM Tools, Drainage Tools가 QGIS plug-in으로 제공
-- https://github.com/floodmodel/Spatial Tools 에서 다운로드
+- https://github.com/floodmodel/SpatialTools 에서 다운로드

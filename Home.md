@@ -33,6 +33,7 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
 
 ## Download
 ### Latest version
+* https://github.com/floodmodel/GRM 의 DownloadDocumentAndStableBinary 폴더에서 다운로드
 * GRM.exe
  Console 방식으로 실행되는 GRM 모형(GRM2017 베타 버전)    
  GRM2017 모형 실행 파일, Sample data 포함
@@ -42,6 +43,7 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
 * GRM 환경설정 및 시작 가이드라인 
   GRM 모형을 처음 시작하기 위한 환경설정 등을 포함한 가이드 라인
 ### MW-GRM
+* https://github.com/floodmodel/GRM 의 DownloadDocumentAndStableBinary 폴더에서 다운로드
 * MWGRM    
   MapWindow 4.8.8 환경에서 실행하기 위한 plug-in    
   GRM2016모형 실행파일, MapWindow plug-in GUI, GRM Tools, Sample Data 포함    
@@ -54,9 +56,10 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
   MWGRM을 처음 사용하기 위한 가이드 라인
 
 ### QGIS-GRM
-- GRM 모형의 QGIS plugin GUI
 - https://github.com/floodmodel/QGIS-GRM 에서 다운로드
+- GRM 모형의 QGIS plugin GUI
+
 
 ### Pre- and post-processing tools
-- GRM Tools, Drainage Tools가 QGIS plug-in으로 제공
 - https://github.com/floodmodel/SpatialTools 에서 다운로드
+- GRM Tools, Drainage Tools가 QGIS plug-in으로 제공

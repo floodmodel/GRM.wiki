@@ -32,21 +32,28 @@ Pre- and post-processing tools consist of Drainage Tools and GRM Tools.
 
 ## Download
 ### Latest version
-* [GRM2017 beta](https://github.com/floodmodel/GRM/blob/master/GRMv2017_20170803.zip) (uploaded Aug. 03, 2017)    
- The GRM model running on a console window (GRM2017 beta version)    
+* Download from DownloadDocumentAndStableBinary folder at https://github.com/floodmodel/GRM
+* GRM.exe 
+ The GRM model running on a console window
  Including the GRM2017 model executable file and sample data 
 
-* [GRMv2017 manual in Korean.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017_manual_20170803_Korean.pdf) (uploaded Aug. 03, 2017)
-* [GRMv2017 manual in English.pdf](https://github.com/floodmodel/GRM/blob/master/GRMv2017_manual_20170803_English.pdf) (uploaded Aug. 03, 2017)
+* GRM manual (in Korean)
+* GRM manual (in English)
 
 ### MW-GRM
-* [MWGRMv2016_20170301](https://github.com/floodmodel/GRM/blob/master/MWGRM_20170301.zip) (uploaded June 20, 2017)    
+* Download from DownloadDocumentAndStableBinary folder at https://github.com/floodmodel/GRM
+* MWGRM    
   MapWindow 4.8.8 plug-in for the GRM2016    
   Including the GRM2016 model executable file, MapWindow plug-in files, GRM Tools, and Sample data    
-  This had been developed in 2016. And it is managed for not functional upgrade but fixing minor bug.    
+  This had been developed in 2016. And it is not managed or upgraded any more.    
 
-* [MWGRMv2016 manual in Korean.pdf](https://github.com/floodmodel/GRM/blob/master/MWGRM_GRMv2016_manual_20170305_Korean.pdf) (uploaded June 20, 2017)
+* MWGRM manual (in Korean)
+
+### QGIS-GRM
+- Download at https://github.com/floodmodel/QGIS-GRM
+- QGIS plugin GUI of GRM model
+
 
 ### Pre- and post-processing tools
-- Current : GRM Tools are included in MW-GRM.
-- Future : GRM Tools and Drainage Tools will be provided within QGIS plug-in of GRM
+- Download at https://github.com/floodmodel/SpatialTools
+- QGIS plug-ins of GRM Tools and Drainage Tools

@@ -12,10 +12,10 @@ GRM 모형의 개발 연혁은 다음과 같다.
 GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있으며, 모형의 안정성 향상, 기능 추가, 모델링 S/W 개발 등이 진행되고 있다.
 
 ## GRM GUI
-* 2017.3. 현재 GRM GUI는 GRM v2016 모형과 통합된 형태로 개발되었으며,     
+* GRM GUI는 GRM v2016 모형과 통합된 형태로 개발된 바 있으며,     
 MapWindow 4.8.8 plug-in 인 MW-GRM에 포함되어 있다.    
 * MW-GRM은 GRM v2017은 지원하지 않는다.    
-* 2018.2. 현재 GRM v2017에 대한 QGIS plug-in GUI를 개발 중에 있다.
+* 현재 GRM v2018에 대한 QGIS plug-in GUI를 개발 중에 있다.
 
 ## Pre and post-processing tools
 GRM 모형은 DEM, 토양도 및 토지피복도를 이용해서 생성된 지형 및 공간자료와 강우 래스터 자료 등과 같은 많은 래스터 자료를 이용한다.
@@ -35,8 +35,8 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
 ### Latest version
 * https://github.com/floodmodel/GRM 의 DownloadDocumentAndStableBinary 폴더에서 다운로드
 * GRM model    
- Console 방식으로 실행되는 GRM 모형(GRM2017 베타 버전)    
- GRM2017 모형 실행 파일, Sample data 포함
+ Console 방식으로 실행되는 GRM 모형(GRM2018 버전)    
+ GRM2018 모형 실행 파일, Sample data 포함
 
 * GRM manual (in Korean)
 * GRM manual (in English)

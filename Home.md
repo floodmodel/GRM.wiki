@@ -42,17 +42,6 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
 * GRM manual (in English)
 * GRM 환경설정 및 시작 가이드라인 
   GRM 모형을 처음 시작하기 위한 환경설정 등을 포함한 가이드 라인
-### MW-GRM
-* https://github.com/floodmodel/GRM 의 DownloadDocumentAndStableBinary 폴더에서 다운로드
-* MWGRM    
-  MapWindow 4.8.8 환경에서 실행하기 위한 plug-in    
-  GRM2016모형 실행파일, MapWindow plug-in GUI, GRM Tools, Sample Data 포함    
-  2016년까지 개발된 모형으로 더 이상 유지관리 및 개선 안됨    
-
-* MWGRM manual (in Korean)    
-  MWGRM을 사용하기 위한 설명서
-
-* MWGRM 환경설정 및 시작 가이드라인
 
 ### QGIS-GRM
 - https://github.com/floodmodel/GRM-GUI 에서 다운로드

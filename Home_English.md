@@ -35,10 +35,10 @@ Pre- and post-processing tools consist of Drainage Tools and GRM Tools.
 * 
 * GRM model    
  Including the GRM2018 model executable files and sample data.   
- Download from DownloadStableBinariesAndSampleData folder at https://github.com/floodmodel/GRM 
+ Download from https://github.com/floodmodel/GRM/DownloadStableBinariesAndSampleData 
 
 * GRM manual  
- Download from DownloadDocuments folder at https://github.com/floodmodel/GRM  
+ Download from https://github.com/floodmodel/GRM/DownloadDocuments  
 
 ### QGIS-GRM
 - Download at https://github.com/floodmodel/QGIS-GRM

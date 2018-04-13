@@ -41,10 +41,10 @@ Pre- and post-processing tools consist of Drainage Tools and GRM Tools.
  Download from DownloadDocuments folder at https://github.com/floodmodel/GRM  
 
 ### QGIS-GRM
-- Download at https://github.com/floodmodel/GRM-GUI
+- Download at https://github.com/floodmodel/QGIS-GRM
 - QGIS plugin GUI of GRM model
 
 
 ### Pre- and post-processing tools
-- Download at https://github.com/floodmodel/Spatial-Tools
-- QGIS plug-ins of GRM Tools and Drainage Tools
+- Download at https://github.com/floodmodel/Drainage
+- QGIS plug-ins of drainage Tools for DEM processing

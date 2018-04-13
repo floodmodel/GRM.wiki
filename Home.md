@@ -43,9 +43,9 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
  https://github.com/floodmodel/GRM 의 DownloadDocuments 폴더에서 다운로드
 
 ### QGIS-GRM
-- https://github.com/floodmodel/GRM-GUI 에서 다운로드
+- https://github.com/floodmodel/QGIS-GRM 에서 다운로드
 - GRM 모형의 QGIS plugin GUI
 
 ### Pre- and post-processing tools
-- https://github.com/floodmodel/Spatial-Tools 에서 다운로드
+- https://github.com/floodmodel/Drainage 에서 다운로드
 - GRM Tools, Drainage Tools가 QGIS plug-in으로 제공

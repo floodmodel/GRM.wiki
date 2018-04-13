@@ -33,15 +33,14 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
 
 ## Download
 ### Latest version
-* https://github.com/floodmodel/GRM 의 DownloadDocumentAndStableBinary 폴더에서 다운로드
-* GRM model    
- Console 방식으로 실행되는 GRM 모형(GRM2018 버전)    
+* GRM model and sample data   
  GRM2018 모형 실행 파일, Sample data 포함
+ https://github.com/floodmodel/GRM 의 DownloadStableBinariesAndSampleData 폴더에서 다운로드
 
-* GRM manual (in Korean)
-* GRM manual (in English)
-* GRM 환경설정 및 시작 가이드라인 
-  GRM 모형을 처음 시작하기 위한 환경설정 등을 포함한 가이드 라인
+* GRM manual
+ 한글 및 영문 매뉴얼
+ GRM 환경설정 및 시작 가이드라인 
+ https://github.com/floodmodel/GRM 의 DownloadDocuments 폴더에서 다운로드
 
 ### QGIS-GRM
 - https://github.com/floodmodel/GRM-GUI 에서 다운로드

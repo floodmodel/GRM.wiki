@@ -48,4 +48,4 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
 
 ### Pre- and post-processing tools
 - https://github.com/floodmodel/Drainage 에서 다운로드
-- GRM Tools, Drainage Tools가 QGIS plug-in으로 제공
+- DEM을 이용한 Drainage Tools가 QGIS plug-in으로 제공

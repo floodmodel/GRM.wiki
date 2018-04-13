@@ -38,8 +38,8 @@ GRM Tools에서는 다수의 입력파일과 모의결과 파일을 전후처리
  https://github.com/floodmodel/GRM 의 DownloadStableBinariesAndSampleData 폴더에서 다운로드
 
 * GRM manual   
- 한글 및 영문 매뉴얼
- GRM 환경설정 및 시작 가이드라인 
+ 한글 및 영문 매뉴얼  
+ GRM 환경설정 및 시작 가이드라인   
  https://github.com/floodmodel/GRM 의 DownloadDocuments 폴더에서 다운로드
 
 ### QGIS-GRM

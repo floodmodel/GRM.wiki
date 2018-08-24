@@ -49,5 +49,5 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 - GRM 모형의 QGIS plugin GUI
 
 ### Pre- and post-processing tools
-- * https://github.com/floodmodel/Drainage/releases 에서 다운로드
+- https://github.com/floodmodel/Drainage/releases 에서 다운로드
 - DEM을 이용한 Drainage Tools가 QGIS plug-in으로 제공

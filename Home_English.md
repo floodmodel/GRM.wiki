@@ -7,32 +7,34 @@ The Grid-based Rainfall–Runoff Model (GRM) is a physically based distributed r
 * In 2014, infiltration, subsurface flow, and base flow simulation methods were improved and the MW-GRM plug-in that could run on MapWindow GIS (v.4.8.8), an open source GIS, was developed. 
 * In 2015, the sensitivity of the calculation time step (dt) was improved. Moreover, the real-time flow analysis module was improved to allow simulations of the real-time flow control. A multi-site calibration method that allowed coupled analysis of multiple watershed systems was developed. 
 * In 2017, the GRM was separated from GIS and graphic user interfaces (GUIs) and was developed into an independent executable file. In addition, a parallel computation method using .NET and a method that could change the calculation time step (dt) during simulation were developed. 
+* In 2018, QGIS pluin GUI that could run on QGIS (v.2.18.13 or over), an open source GIS, was developed.
 
 The GRM is continuously being developed by Korea Institute of Civil Engineering and Building Technology. A stability improvement of the model, addition of functions, and development of modeling softwares are currently in progress.
 
 ## GRM GUI
 * GRM GUI was developed as integrating the GRM v2016 with GUI, and released as MapWindow 4.8.8 plug-in (MW-GRM).    
-* The GRM v2018 is not supported in the MW-GRM.    
-* Currently, the GRM GUI for QGIS plug-in for GRM v2018 is in developing.
+* The GRM v2017 and over are not supported in the MW-GRM.    
+* From GRM v2018, the GRM GUI for QGIS plug-in (QGIS-GRM) has been provided.   
+  (https://github.com/floodmodel/QGIS-GRM/wiki)
 
 ## Pre and post-processing tools
 The GRM uses many topographical and spatial data established based on a DEM, soil and land cover maps,
-and rainfall raster file as input data.    
-Pre- and post-processing tools provide various functions to make the GRM input files and to process raster files.    
-Pre- and post-processing tools consist of Drainage Tools and GRM Tools.
+and rainfall raster file as input data. Pre- and post-processing tools consist of Drainage Tools and GRM Tools and provide various functions to make the GRM input files and to process raster files.    
 
 1. GRM Tools    
-    GRM Tools include various functions for pre- and post-processing of many input and output files.
+* GRM Tools include various functions for pre- and post-processing of many input and output files.
 * Creating raster data using point data, raster file conversion, raster file clipping and resampling, editing text file, and rainfall data calibration
 * Extracting information from raster time series data, making rainfall data using satellite image data, and making soil texture and soil depth data from detailed soil map
+* GRM Tools were provied in MW-GRM(have no plan to develop QGIS pluing).
 
 2. Drainage Tools    
-    (Drainage Tools is currently in developing. It will be provied within the GRM QGIS plug-in GUI.)    
-* The watershed, slope, flow direction, flow accumulation, stream network raster files generated in DEM analyses can be created using the Drainge Tools.
+* The watershed, slope, flow direction, flow accumulation, stream network raster files generated in DEM analyses can be created using the Drainge Tools (QGIS plugin).
+* TauDEM and GDAL were used.
+* https://github.com/floodmodel/Drainage/tree/master/DownloadDocument
+* https://github.com/floodmodel/Drainage/releases
 
 ## Download
 ### Latest version
-* 
 * GRM model    
  Including the GRM2018 model executable files and sample data.   
  Download from https://github.com/floodmodel/GRM/DownloadStableBinariesAndSampleData 
@@ -41,10 +43,9 @@ Pre- and post-processing tools consist of Drainage Tools and GRM Tools.
  Download from https://github.com/floodmodel/GRM/DownloadDocuments  
 
 ### QGIS-GRM
-- Download at https://github.com/floodmodel/QGIS-GRM
 - QGIS plugin GUI of GRM model
-
+- Download at https://github.com/floodmodel/QGIS-GRM/releases
 
 ### Pre- and post-processing tools
-- Download at https://github.com/floodmodel/Drainage
 - QGIS plug-ins of drainage Tools for DEM processing
+- Download at https://github.com/floodmodel/Drainage/releases

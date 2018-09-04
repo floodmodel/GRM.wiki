@@ -26,6 +26,7 @@ and rainfall raster file as input data. Pre- and post-processing tools consist o
 * Raster file conversion, raster file clipping and resampling, and editing text file.
 * Extracting information from raster time series data, simple algebraic and conditional calculations.
 * https://github.com/floodmodel/GRM/tree/master/DownloadStableBinariesAndSampleData/Tok
+* Setting and starting guideline : https://github.com/floodmodel/GRM/blob/master/DownloadStableBinariesAndSampleData/Tok/Tok_SettingAndStarting_Guideline_20180904.pdf 
 
 2. Drainage Tools    
 * The watershed, slope, flow direction, flow accumulation, stream network raster files generated in DEM analyses can be created using the Drainge Tools (QGIS plugin).
@@ -39,7 +40,7 @@ and rainfall raster file as input data. Pre- and post-processing tools consist o
  Including the GRM2018 model executable files and sample data.   
  Download from https://github.com/floodmodel/GRM/DownloadStableBinariesAndSampleData 
 
-* GRM manual  
+* GRM manual, setting and starting guideline
  Download from https://github.com/floodmodel/GRM/DownloadDocuments  
 
 ### QGIS-GRM

@@ -40,7 +40,7 @@ and rainfall raster file as input data. Pre- and post-processing tools consist o
  Including the GRM2018 model executable files and sample data.   
  Download from https://github.com/floodmodel/GRM/DownloadStableBinariesAndSampleData 
 
-* GRM manual, setting and starting guideline
+* GRM manual, setting and starting guideline.
  Download from https://github.com/floodmodel/GRM/DownloadDocuments  
 
 ### QGIS-GRM

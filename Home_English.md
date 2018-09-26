@@ -50,4 +50,4 @@ and rainfall raster file as input data. Pre- and post-processing tools consist o
 ### Pre- and post-processing tools
 - QGIS plug-ins of drainage Tools for DEM processing. 
   Download at https://github.com/floodmodel/Drainage/releases
-- Tok tool. Download at https://github.com/floodmodel/GRM/tree/master/DownloadStableBinariesAndSampleData/Tok
+- Tok tool. Download at https://github.com/floodmodel/Tok/tree/master/StableBinariesAndDocuments

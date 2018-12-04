@@ -8,7 +8,7 @@ GRM 모형의 개발 연혁은 다음과 같다.
 * 2014년에는 침투, 지표하 유출, 기저유출 모의 기법이 개선되었다. 오픈소스 GIS인 MapWindow GIS(v.4.8.8)에서 실행할 수 있는 plug-in인 MW-GRM이 개발되었다. 
 * 2015년에는 계산시간 간격(dt)에 대한 민감도가 개선되었다. 실시간 유출해석 모듈에서 실시간 흐름제어(flow control)를 모의할 수 있도록 개선되었다. 다수의 유역시스템을 연계 해석할 수 있는 다지점 보정기법이 개발되었다.
 * 2017년에는 GRM 모형을 GIS 및 GUI와 분리하여 독립적인 실행파일로 개발하였다. .NET을 이용한 병렬계산 기법과 계산시간 간격(dt)을 변화시킬 수 있는 기법을 개발하였다.
-* 2018년에는 오픈소스 GIS인 QGIS(v2.18.13 이상)에서 실행할 수 있는 plug-in GUI 인 QGIS-GRM이 개발되었다. 
+* 2018년에는 오픈소스 GIS인 QGIS(v2.18.13 이상)에서 실행할 수 있는 plug-in GUI 인 QGIS-GRM이 개발되었다. Visual Basic .NET을 이용해서 개발되었던 GRM 모형을 C# 언어로 변환하였다.
 
 GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있으며, 모형의 안정성 향상, 기능 추가, 모델링 S/W 개발 등이 진행되고 있다.
 
@@ -38,13 +38,13 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 ## Download
 ### Latest version
 * GRM model and sample data   
- GRM2018 모형 실행 파일과 sample data  
- https://github.com/floodmodel/GRM/DownloadStableBinariesAndSampleData 에서 다운로드
+ GRM2019 모형 실행 파일과 sample data  
+ https://github.com/floodmodel/GRM/tree/master/DownloadStableBinSampleDataDocuments 에서 다운로드
 
 * GRM manual   
  한글 및 영문 매뉴얼  
  GRM 환경설정 및 시작 가이드라인   
- https://github.com/floodmodel/GRM/DownloadDocuments 에서 다운로드
+ https://github.com/floodmodel/GRM/tree/master/DownloadStableBinSampleDataDocuments 에서 다운로드
 
 ### QGIS-GRM
 - GRM 모형의 QGIS plugin GUI

@@ -7,7 +7,7 @@ The Grid-based Rainfall–Runoff Model (GRM) is a physically based distributed r
 * In 2014, infiltration, subsurface flow, and base flow simulation methods were improved and the MW-GRM plug-in that could run on MapWindow GIS (v.4.8.8), an open source GIS, was developed. 
 * In 2015, the sensitivity of the calculation time step (dt) was improved. Moreover, the real-time flow analysis module was improved to allow simulations of the real-time flow control. A multi-site calibration method that allowed coupled analysis of multiple watershed systems was developed. 
 * In 2017, the GRM was separated from GIS and graphic user interfaces (GUIs) and was developed into an independent executable file. In addition, a parallel computation method using .NET and a method that could change the calculation time step (dt) during simulation were developed. 
-* In 2018, QGIS pluin GUI that could run on QGIS (v.2.18.13 or over), an open source GIS, was developed.
+* In 2018, QGIS pluin GUI that could run on QGIS (v.2.18.13 or over), an open source GIS, was developed. The GRM model codes were converted from Visual Basic .NET into C#.
 
 The GRM is continuously being developed by Korea Institute of Civil Engineering and Building Technology. A stability improvement of the model, addition of functions, and development of modeling softwares are currently in progress.
 
@@ -38,10 +38,10 @@ and rainfall raster file as input data. Pre- and post-processing tools consist o
 ### Latest version
 * GRM model    
  Including the GRM2018 model executable files and sample data.   
- Download from https://github.com/floodmodel/GRM/DownloadStableBinariesAndSampleData 
+ Download from https://github.com/floodmodel/GRM/tree/master/DownloadStableBinSampleDataDocuments 
 
 * GRM manual, setting and starting guideline.
- Download from https://github.com/floodmodel/GRM/DownloadDocuments  
+ Download from https://github.com/floodmodel/GRM/tree/master/DownloadStableBinSampleDataDocuments  
 
 ### QGIS-GRM
 - QGIS plugin GUI of GRM model

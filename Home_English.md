@@ -1,4 +1,4 @@
-## Introduction to GRM
+## Introduction to the GRM model
 The Grid-based Rainfall–Runoff Model (GRM) is a physically based distributed rainfall–runoff model used for simulating rainfall–runoff events. A kinematic wave model is used to analyze overland and channel flow and the Green–Ampt model is used to calculate infiltration. It simulates overland flow, channel flow, subsurface flow, base flow, and controlled flow by stream facilities. The finite volume method is used to discretize governing equations and the Newton–Raphson method is used for nonlinear terms.The development history of the GRM is as follows. 
 
 * The GRM was first developed in 2008. It could simulate overland flow, channel flow, subsurface flow, and controlled flow by stream facilities. The model was developed as HyGIS-GRM, an add-on for Hydro Geographic Information System (HyGIS), and was operated as an extension menu under HyGIS.

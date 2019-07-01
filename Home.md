@@ -23,11 +23,11 @@ GRM 모형은 DEM, 토양도 및 토지피복도를 이용해서 생성된 지�
 Pre- and post-processing tools는 GRM의 입력자료 생성과 래스터 파일 처리를 위한 다양한 기능을 제공한다.
 Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 
-1. Tok Tool    
-* Tok Tool에서는 다수의 입력파일과 모의결과 파일을 전후처리하기 위한 다양한 도구를 포함하고 있다.
+1. ALTEK Tool    
+* ALTEK Tool에서는 다수의 입력파일과 모의결과 파일을 전후처리하기 위한 다양한 도구를 포함하고 있다.
 * 래스터 파일의 변환 및 클리핑과 리샘플링, 텍스트 파일 편집, 래스터 시계열 자료로 부터 다양한 정보 추출 기능, 간단한 대수연산 및 조건 연산 등의 기능을 제공한다.
-* 실행파일 : https://github.com/floodmodel/Tok/tree/master/StableBinariesAndDocuments
-* 환경설정 및 시작 가이드라인 : https://github.com/floodmodel/Tok/tree/master/StableBinariesAndDocuments/Tok_SettingAndStarting_Guideline.pdf
+* 실행파일 : https://github.com/floodmodel/ALTEK/tree/master/StableBinariesAndDocuments
+* 환경설정 및 시작 가이드라인 : https://github.com/floodmodel/ALTEK/tree/master/StableBinariesAndDocuments/ALTEK_SettingAndStarting_Guideline.pdf
 
 
 2. Drainage Tools    
@@ -52,4 +52,4 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 
 ### Pre- and post-processing tools
 - DEM을 이용한 Drainage Tools가 QGIS plug-in으로 제공. https://github.com/floodmodel/Drainage/releases 에서 다운로드
-- Tok Tool. https://github.com/floodmodel/Tok/tree/master/StableBinariesAndDocuments 에서 다운로드
+- ALTEK Tool. https://github.com/floodmodel/ALTEK/tree/master/StableBinariesAndDocuments 에서 다운로드

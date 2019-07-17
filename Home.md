@@ -39,12 +39,12 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 ### Latest version
 * GRM model and sample data   
  GRM2019 모형 실행 파일과 sample data  
- https://github.com/floodmodel/GRM/tree/master/DownloadStableBinSampleDataDocuments 에서 다운로드
+ https://github.com/floodmodel/GRM/tree/master/DownloadStableVersion_ExeSampleDataDocuments 에서 다운로드
 
 * GRM manual   
  한글 및 영문 매뉴얼  
  GRM 환경설정 및 시작 가이드라인   
- https://github.com/floodmodel/GRM/tree/master/DownloadStableBinSampleDataDocuments 에서 다운로드
+ https://github.com/floodmodel/GRM/tree/master/DownloadStableVersion_ExeSampleDataDocuments 에서 다운로드
 
 ### QGIS-GRM
 - GRM 모형의 QGIS plugin GUI

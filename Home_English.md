@@ -21,12 +21,12 @@ The GRM is continuously being developed by Korea Institute of Civil Engineering 
 The GRM uses many topographical and spatial data established based on a DEM, soil and land cover maps,
 and rainfall raster file as input data. Pre- and post-processing tools consist of Drainage Tools and GRM Tools and provide various functions to make the GRM input files and to process raster files.    
 
-1. Tok Tool    
-* Tok Tool includes various functions for pre- and post-processing of many input and output files.
+1. ALTEK Tool    
+* ALTEK Tool includes various functions for pre- and post-processing of many input and output files.
 * Raster file conversion, raster file clipping and resampling, and editing text file.
 * Extracting information from raster time series data, simple algebraic and conditional calculations.
-* https://github.com/floodmodel/Tok/tree/master/StableBinariesAndDocuments
-* Setting and starting guideline : https://github.com/floodmodel/Tok/tree/master/StableBinariesAndDocuments/Tok_SettingAndStarting_Guideline.pdf 
+* https://github.com/floodmodel/ALTEK/tree/master/StableBinariesAndDocuments
+* Setting and starting guideline : https://github.com/floodmodel/ALTEK/tree/master/StableBinariesAndDocuments/ALTEK_SettingAndStarting_Guideline.pdf 
 
 2. Drainage Tools    
 * The watershed, slope, flow direction, flow accumulation, stream network raster files generated in DEM analyses can be created using the Drainge Tools (QGIS plugin).
@@ -38,10 +38,10 @@ and rainfall raster file as input data. Pre- and post-processing tools consist o
 ### Latest version
 * GRM model    
  Including the GRM2018 model executable files and sample data.   
- Download from https://github.com/floodmodel/GRM/tree/master/DownloadStableBinSampleDataDocuments 
+ Download from https://github.com/floodmodel/GRM/tree/master/DownloadStableVersion_ExeSampleDataDocuments 
 
 * GRM manual, setting and starting guideline.
- Download from https://github.com/floodmodel/GRM/tree/master/DownloadStableBinSampleDataDocuments  
+ Download from https://github.com/floodmodel/GRM/tree/master/DownloadStableVersion_ExeSampleDataDocuments  
 
 ### QGIS-GRM
 - QGIS plugin GUI of GRM model
@@ -50,4 +50,4 @@ and rainfall raster file as input data. Pre- and post-processing tools consist o
 ### Pre- and post-processing tools
 - QGIS plug-ins of drainage Tools for DEM processing. 
   Download at https://github.com/floodmodel/Drainage/releases
-- Tok tool. Download at https://github.com/floodmodel/Tok/tree/master/StableBinariesAndDocuments
+- ALTEK tool. Download at https://github.com/floodmodel/ALTEK/tree/master/StableBinariesAndDocuments

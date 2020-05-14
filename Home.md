@@ -53,4 +53,4 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 
 ### Pre- and post-processing tools
 - DEM을 이용한 Drainage Tools가 QGIS plug-in으로 제공. https://github.com/floodmodel/Drainage/releases 에서 다운로드
-- ALTEK Tool. https://github.com/floodmodel/ALTEK/tree/master/StableBinariesAndDocuments 에서 다운로드
+- ALTEK Tool. https://github.com/floodmodel/ALTEK/tree/master/DownloadStableVersion_BinariesAndDocuments 에서 다운로드

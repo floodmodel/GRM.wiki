@@ -33,23 +33,16 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 
 2. Drainage Tools    
 * TauDEM과 GDAL을 이용해서 DEM으로부터 유역, 경사, 흐름방향, 흐름누적수, 하천망 등과 같은 GRM의 입력 지형자료를 생성할 수 있는 QGIS plug-in 도구이다.
-* https://github.com/floodmodel/Drainage/tree/master/DownloadDocument
-* https://github.com/floodmodel/Drainage/releases
+* https://github.com/floodmodel/repository_QGIS3.8/tree/master/Drainage
 
 ## Download
 ### Latest version
-* GRM model and sample data   
- GRM2020 모형 실행 파일과 sample data  
- https://github.com/floodmodel/GRM/tree/master/DownloadStableVersion 에서 다운로드
-
-* GRM manual   
- 한글 및 영문 매뉴얼  
- GRM 환경설정 및 시작 가이드라인   
- https://github.com/floodmodel/GRM/tree/master/DownloadStableVersion 에서 다운로드
+* GRM model, sample data, manual, source code   
+  https://github.com/floodmodel/GRM/tree/master/DownloadStableVersion 에서 다운로드
 
 ### QGIS-GRM
-- GRM 모형의 QGIS plugin GUI
-- https://github.com/floodmodel/QGIS-GRM/releases 에서 다운로드
+- GRM 모형의 QGIS plugin GUI  
+  https://github.com/floodmodel/repository_QGIS3.8/tree/master/QGIS_GRM 에서 다운로드
 
 ### Pre- and post-processing tools
 - DEM을 이용한 Drainage Tools가 QGIS plug-in으로 제공. https://github.com/floodmodel/Drainage/releases 에서 다운로드

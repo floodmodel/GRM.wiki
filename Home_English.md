@@ -1,5 +1,5 @@
 ## Introduction to the GRM model
-The Grid-based rainfall–Runoff Model (GRM) is a physically based distributed rainfall–runoff model used for simulating rainfall–runoff events. A kinematic wave model is used to analyze overland and channel flow and the Green–Ampt model is used to calculate infiltration. It simulates overland flow, channel flow, subsurface flow, base flow, and controlled flow by stream facilities. The finite volume method is used to discretize governing equations and the Newton–Raphson method is used for nonlinear terms.The development history of the GRM is as follows. 
+The Grid-based rainfall–Runoff Model (GRM) is a physically based distributed model used for simulating rainfall–runoff events and continuous runoff simulation. A kinematic wave model is used to analyze overland and channel flow and the Green–Ampt model is used to calculate infiltration. It simulates interception, evapotranspiration, snow melt, overland flow, channel flow, subsurface flow, base flow, and controlled flow by stream facilities. The finite volume method is used to discretize governing equations and the Newton–Raphson method is used for nonlinear terms.The development history of the GRM is as follows. 
 
 * The GRM was first developed in 2008. It could simulate overland flow, channel flow, subsurface flow, and controlled flow by stream facilities. The model was developed as HyGIS-GRM, an add-on for Hydro Geographic Information System (HyGIS), and was operated as an extension menu under HyGIS.
 * In 2010, the base flow simulation was added. Moreover, a real-time flow analysis module using real-time rainfall data was developed.
@@ -9,6 +9,8 @@ The Grid-based rainfall–Runoff Model (GRM) is a physically based distributed r
 * In 2017, the GRM was separated from GIS and graphic user interfaces (GUIs) and was developed into an independent executable file. In addition, a parallel computation method using .NET and a method that could change the calculation time step (dt) during simulation were developed. 
 * In 2018, QGIS pluin GUI that could run on QGIS (v.2.18.13 or over), an open source GIS, was developed. The GRM model codes were converted from Visual Basic .NET into C#.
 * In 2020, the model was improved to enable setting of multiple channel information. Options for real-time simulation was added. The GRM model using C++ was developed.
+* In 2021, the model was improved to enable more detailed simulation of reservoir operation.
+* In 2022, interception, evapotranspiration, and snow melt simulation modules were added for continuous runoff simulation.
 
 The GRM is continuously being developed by Korea Institute of Civil Engineering and Building Technology. A stability improvement of the model, addition of functions, and development of modeling softwares are currently in progress.
 

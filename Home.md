@@ -14,6 +14,12 @@ GRM 모형의 개발 연혁은 다음과 같다.
 * 2022년에는 연속형 모의를 위한 차단, 증발산, 융설 모의 모듈이 추가되었다.
 
 GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있으며, 모형의 안정성 향상, 기능 추가, 모델링 S/W 개발 등이 진행되고 있다.
+<br/>  
+
+## The WMO inventory of the recommended model for flood forecasting and early warning systems  
+* WMO web page link  
+  https://www.floodmanagement.info/e2e-ews-ff-community-of-practice-area/resources/inventory/grm
+<br/>  
 
 ## GRM GUI
 * GRM v2016까지의 MapWindow 4.8.8 plug-in GUI인 MW-GRM을 제공한 바 있다.

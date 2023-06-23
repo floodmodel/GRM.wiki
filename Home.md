@@ -13,7 +13,7 @@ GRM 모형의 개발 연혁은 다음과 같다.
 * 2021년에는 저수지 운영을 좀 더 상세히 모의할 수 있도록 개선되었다. 
 * 2022년에는 연속형 모의를 위한 차단, 증발산, 융설 모의 모듈이 추가되었다.
 
-GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있으며, 모형의 안정성 향상, 기능 추가, 모델링 S/W 개발 등이 진행되고 있다.
+GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있으며, 모형의 안정성 향상, 기능 추가, 모델링 S/W 개발 등이 진행되고 있다.  
 <br/>  
 
 ## The WMO inventory of the recommended model for flood forecasting and early warning systems  
@@ -25,7 +25,8 @@ GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 * GRM v2016까지의 MapWindow 4.8.8 plug-in GUI인 MW-GRM을 제공한 바 있다.
   (MW-GRM은 GRM v2017 이상의 버전은 지원하지 않는다.)    
 * GRM v2018부터는 QGIS plug-in GUI인 QGIS-GRM을 이용할 수 있다.
-  (https://github.com/floodmodel/Plugin_repository_QGIS3.10/wiki/QGIS_GRM)
+  (https://github.com/floodmodel/Plugin_repository_QGIS3.10/wiki/QGIS_GRM)  
+<br/>  
 
 ## Pre and post-processing tools
 GRM 모형은 DEM, 토양도 및 토지피복도를 이용해서 생성된 지형 및 공간자료와 강우 래스터 자료 등과 같은 많은 래스터 자료를 이용한다.
@@ -38,10 +39,10 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 * 실행파일 : https://github.com/swallowWings/ALTEK/tree/master/DownloadStableVersion  
 * 환경설정 및 시작 가이드라인 : https://github.com/swallowWings/ALTEK/tree/master/DownloadStableVersion/ALTEK_SettingAndStarting_Guideline.pdf
 
-
 2. Drainage Tools    
 * TauDEM과 GDAL을 이용해서 DEM으로부터 유역, 경사, 흐름방향, 흐름누적수, 하천망 등과 같은 GRM의 입력 지형자료를 생성할 수 있는 QGIS plug-in 도구이다.
-* https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Drainage
+* https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Drainage 
+<br/>  
 
 ## Download
 ### Latest version
@@ -51,7 +52,6 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
 ### GUI S/W (QGIS-GRM)
 - GRM 모형의 QGIS plugin GUI  
   https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_GRM 에서 다운로드
-
 
 ### Pre- and post-processing tools
 - DEM을 이용한 Drainage Tools가 QGIS plug-in으로 제공. https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Drainage 에서 다운로드

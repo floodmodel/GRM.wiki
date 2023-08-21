@@ -17,8 +17,8 @@ The GRM is continuously being developed by Korea Institute of Civil Engineering 
 ## GRM GUI
 * GRM GUI was developed as integrating the GRM v2016 with GUI, and released as MapWindow 4.8.8 plug-in (MW-GRM).    
 * The GRM v2017 and over are not supported in the MW-GRM.    
-* From GRM v2018, the GRM GUI for QGIS plug-in (QGIS-GRM) has been provided.   
-  (https://github.com/floodmodel/QGIS-GRM/wiki)
+* From GRM v2018, the GRM GUI for QGIS plug-in (QGRM) has been provided.   
+  (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGRM)
 
 ## Pre and post-processing tools
 The GRM uses many topographical and spatial data established based on a DEM, soil and land cover maps,
@@ -42,9 +42,9 @@ and rainfall raster file as input data. Pre- and post-processing tools consist o
  Including the GRM2018 model, sample data, manual, source code     
  Download at https://github.com/floodmodel/GRM/tree/master/DownloadStableVersion 
 
-### QGIS-GRM
+### QGRM
 - QGIS plugin GUI of GRM model  
-  Download at https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_GRM  
+  Download at https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGRM  
 
 ### Pre- and post-processing tools
 - QGIS plug-ins of drainage Tools for DEM processing. 

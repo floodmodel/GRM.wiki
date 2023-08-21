@@ -7,7 +7,7 @@ The Grid-based rainfall–Runoff Model (GRM) is a physically based distributed m
 * In 2014, infiltration, subsurface flow, and base flow simulation methods were improved and the MW-GRM plug-in that could run on MapWindow GIS (v.4.8.8), an open source GIS, was developed. 
 * In 2015, the sensitivity of the calculation time step (dt) was improved. Moreover, the real-time flow analysis module was improved to allow simulations of the real-time flow control. A multi-site calibration method that allowed coupled analysis of multiple watershed systems was developed. 
 * In 2017, the GRM was separated from GIS and graphic user interfaces (GUIs) and was developed into an independent executable file. In addition, a parallel computation method using .NET and a method that could change the calculation time step (dt) during simulation were developed. 
-* In 2018, QGIS pluin GUI that could run on QGIS (v.2.18.13 or over), an open source GIS, was developed. The GRM model codes were converted from Visual Basic .NET into C#.
+* In 2018, QGIS pluin GUI that could run on QGIS, an open source GIS, was developed. The GRM model codes were converted from Visual Basic .NET into C#.
 * In 2020, the model was improved to enable setting of multiple channel information. Options for real-time simulation was added. The GRM model using C++ was developed.
 * In 2021, the model was improved to enable more detailed simulation of reservoir operation.
 * In 2022, interception, evapotranspiration, and snow melt simulation modules were added for continuous runoff simulation.

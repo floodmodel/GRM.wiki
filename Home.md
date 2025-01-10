@@ -26,7 +26,7 @@ GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   (MW-GRM은 GRM v2017 이상의 버전은 지원하지 않는다.)    
 * GRM v2018부터는 QGIS plug-in GUI인 QGRM을 이용할 수 있다.
   (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGRM)  
-* QGRM 설치 및 실행 방법은 QGRM tutorial을 참고하면 된다.  
+* QGRM 설치 및 실행 방법은 QGRM tutorial을 참고한다.
   (https://github.com/floodmodel/GRM/blob/master/DownloadStableVersion/QGRM_tutorial.pdf)  
 <br/>  
 

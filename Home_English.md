@@ -12,7 +12,7 @@ The Grid-based rainfall–Runoff Model (GRM) is a physically based distributed m
 * In 2021, the model was improved to enable more detailed simulation of reservoir operation.
 * In 2022, interception, evapotranspiration, and snow melt simulation modules were added for continuous runoff simulation.
 
-The GRM is continuously being developed by Korea Institute of Civil Engineering and Building Technology. A stability improvement of the model, addition of functions, and development of modeling softwares are currently in progress.
+The GRM is continuously being developed by Korea Institute of Civil Engineering and Building Technology. A stability improvement of the model, addition of functions, and development of modeling softwares are currently in progress.  
 
 ## GRM GUI
 * GRM GUI was developed as integrating the GRM v2016 with GUI, and released as MapWindow 4.8.8 plug-in (MW-GRM).    
@@ -20,7 +20,7 @@ The GRM is continuously being developed by Korea Institute of Civil Engineering 
 * From GRM v2018, the GRM GUI for QGIS plug-in (QGRM) has been provided.   
   (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGRM)
 * The guideline for setting up and how to use the QGRM (QGRM tutorial).
-  (https://github.com/floodmodel/GRM/blob/master/DownloadStableVersion/QGRM_tutorial.pdf)
+  (https://github.com/floodmodel/GRM/blob/master/DownloadStableVersion/QGRM_tutorial.pdf)  
 
 ## Pre and post-processing tools
 The GRM uses many topographical and spatial data established based on a DEM, soil and land cover maps,

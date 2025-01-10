@@ -19,7 +19,7 @@ The GRM is continuously being developed by Korea Institute of Civil Engineering 
 * The GRM v2017 and over are not supported in the MW-GRM.    
 * From GRM v2018, the GRM GUI for QGIS plug-in (QGRM) has been provided.   
   (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGRM)
-* QGRM tutorial is the guideline for setting up and how to use the QGRM.
+* The guideline for setting up and how to use the QGRM (QGRM tutorial).
   (https://github.com/floodmodel/GRM/blob/master/DownloadStableVersion/QGRM_tutorial.pdf)
 
 ## Pre and post-processing tools

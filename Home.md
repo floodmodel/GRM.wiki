@@ -25,7 +25,7 @@ GRM 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 * GRM v2016까지의 MapWindow 4.8.8 plug-in GUI인 MW-GRM을 제공한 바 있다.
   (MW-GRM은 GRM v2017 이상의 버전은 지원하지 않는다.)    
 * GRM v2018부터는 QGIS plug-in GUI인 QGRM을 이용할 수 있다.
-  (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGRM)  
+  (https://github.com/floodmodel/Plugin_repository_QGIS3/tree/main/QGRM)  
 * QGRM 설치 및 실행 방법은 QGRM tutorial을 참고한다.
   (https://github.com/floodmodel/GRM/blob/master/DownloadStableVersion/QGRM_tutorial.pdf)  
 <br/>  
@@ -57,7 +57,7 @@ Pre- and post-processing tools는 Drainage Tools와 GRM Tools로 구성된다.
   https://github.com/floodmodel/GRM/blob/master/DownloadStableVersion/QGRM_tutorial.pdf 
 
 ### Pre- and post-processing tools
-- DEM을 이용한 Drainage Tools가 QGIS plug-in으로 제공. https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Drainage 에서 다운로드
+- DEM을 이용한 Drainage Tools가 QGIS plug-in으로 제공. https://github.com/floodmodel/Plugin_repository_QGIS3/tree/main/QGIS_Drainage 에서 다운로드
 - danmuji Tool. https://github.com/softsnack/danmuji/tree/master/DownloadStableVersion 에서 다운로드  
 <br/>  
 
